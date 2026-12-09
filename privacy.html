@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start Board — Privacy Policy</title>
+<style>
+  /* Одна колонка тексту ~65 знаків; зверху назва додатка й рядок мов, далі політика вибраної мови. */
+  :root { --bg: #fbfbfa; --ink: #1b1d21; --muted: #5a606a; --line: #dfe2e6; --accent: #1f5fae; --mark: #ffe08a;
+    --font: "Segoe UI", system-ui, -apple-system, "Noto Sans", Roboto, Arial, sans-serif; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17191d; --ink: #eceef1; --muted: #a3aab4; --line: #343a42; --accent: #8ab8f0; --mark: #6b5200; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font); }
+  .in { max-width: 712px; margin: 0 auto; padding: 44px 24px 72px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 15px; color: inherit; text-decoration: none; }
+  .ico { width: 30px; height: 30px; flex: none; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; padding: 12px 0; margin-top: 26px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  nav a { text-decoration: none; padding: 2px 0; }
+  nav a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  article { scroll-margin-top: 400px; }
+  h1 { font-size: 34px; font-weight: 600; line-height: 1.2; margin: 28px 0 6px; text-wrap: balance; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .sum { font-size: 18px; line-height: 1.55; margin: 0 0 8px; }
+  h2 { font-size: 20px; font-weight: 600; line-height: 1.3; margin: 32px 0 8px; text-wrap: balance; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 1.3em; }
+  li + li { margin-top: 5px; }
+  mark { background: var(--mark); color: inherit; padding: 0 4px; }
+  /* мова: без якоря — англійська; з якорем (#uk) — лише вибрана. Браузер без :has покаже англійську й вибрану разом. */
+  article:not(#en):not(:target) { display: none; }
+  body:has(article:target) #en:not(:target) { display: none; }
+  body:not(:has(article:target)) nav a[href="#en"] { color: var(--ink); font-weight: 600; }
+  body:has(#en:target) nav a[href="#en"] { color: var(--ink); font-weight: 600; }
+  body:has(#uk:target) nav a[href="#uk"] { color: var(--ink); font-weight: 600; }
+  body:has(#de:target) nav a[href="#de"] { color: var(--ink); font-weight: 600; }
+  body:has(#es:target) nav a[href="#es"] { color: var(--ink); font-weight: 600; }
+  body:has(#fr:target) nav a[href="#fr"] { color: var(--ink); font-weight: 600; }
+  body:has(#it:target) nav a[href="#it"] { color: var(--ink); font-weight: 600; }
+  body:has(#pl:target) nav a[href="#pl"] { color: var(--ink); font-weight: 600; }
+  body:has(#pt:target) nav a[href="#pt"] { color: var(--ink); font-weight: 600; }
+  @media (max-width: 480px) { .in { padding: 28px 16px 56px; } h1 { font-size: 28px; } .sum { font-size: 17px; } }
+  @media print { nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="in">
+<a class="brand" href="./"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M16.6 16.8L79.4 9L79.4 87L16.6 79.2Z" fill="#0078d4" stroke="#0078d4" stroke-width="12" stroke-linejoin="round"/><path d="M22.2 23.1L33.9 22L33.9 36.2L22.2 36.7ZM38 21.6L51.3 20.3L51.3 35.5L38 36ZM55.9 19.9L71 18.4L71 34.6L55.9 35.3ZM22.2 41.2L33.9 40.9L33.9 55.1L22.2 54.8ZM38 40.8L51.3 40.4L51.3 55.6L38 55.2ZM55.9 40.3L71 39.9L71 56.1L55.9 55.7ZM22.2 59.3L33.9 59.8L33.9 74L22.2 72.9ZM38 60L51.3 60.5L51.3 75.7L38 74.4ZM55.9 60.7L71 61.4L71 77.6L55.9 76.1Z" fill="#fff"/></svg>Start Board</a>
+<nav aria-label="Language"><a href="#en" lang="en" hreflang="en">English</a><a href="#uk" lang="uk" hreflang="uk">Українська</a><a href="#de" lang="de" hreflang="de">Deutsch</a><a href="#es" lang="es" hreflang="es">Español</a><a href="#fr" lang="fr" hreflang="fr">Français</a><a href="#it" lang="it" hreflang="it">Italiano</a><a href="#pl" lang="pl" hreflang="pl">Polski</a><a href="#pt" lang="pt" hreflang="pt">Português</a></nav>
+<main>
+<article id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="date">Effective 9 December 2026</p>
+<p class="sum">Start Board is a browser extension that replaces the new-tab page with a grid of your shortcuts. It has no server, no account, no analytics and no ads. Nothing you do in it is sent to the developer or to anyone else.</p>
+<h2>What is stored on your device</h2>
+<ul>
+<li>Your shortcuts: site addresses, titles and categories.</li>
+<li>Your settings: style, theme, grid and colors.</li>
+<li>The background image, if you choose one.</li>
+<li>Page screenshots, if you allow them.</li>
+</ul>
+<p>All of this stays in your browser profile on this computer. It is not encrypted separately from the rest of your browser data.</p>
+<h2>Page screenshots</h2>
+<p>Screenshots are off until you allow the extension to access websites. You can refuse and use color tiles instead.</p>
+<p>A screenshot shows the top of a page as you see it, including after you sign in, so it may show your mail, an account page or other personal content.</p>
+<p>While access is allowed, the extension looks at the address of each page you open, only to tell whether it is one of your tiles. Addresses of other pages are not stored.</p>
+<ul>
+<li>Screenshots are taken only of sites that are on your tiles.</li>
+<li>They are never taken in private (incognito) windows.</li>
+<li>They are kept only on this computer and in a backup file that you save yourself.</li>
+</ul>
+<h2>Most visited sites</h2>
+<p>If you choose “Add your most visited sites” when you first start, the extension asks the browser for its list of most visited sites, reads it once, turns the top sites into shortcuts and gives the permission back straight away. The rest of the list is not kept.</p>
+<h2>The “Add to start page” menu item</h2>
+<p>When you choose “Add to start page” in a tab’s menu, the extension reads the address and title of that one tab.</p>
+<h2>Backup file</h2>
+<p>A backup file is created only when you save it yourself. It holds your shortcuts, settings and page screenshots, but not the background image. The file is not encrypted. Where you keep it and who you give it to is up to you.</p>
+<h2>What the extension does not do</h2>
+<ul>
+<li>It does not send any data to the developer or to third parties.</li>
+<li>It has no analytics, ads, error reports or remotely loaded code.</li>
+<li>It does not sell or share data, because it does not have any.</li>
+</ul>
+<h2>Deleting your data</h2>
+<p>You can take back access to websites at any time in the browser’s extension settings; no new screenshots are taken after that. Removing the extension deletes everything it stored in the browser. Backup files that you saved stay where you put them.</p>
+<h2>About this page</h2>
+<p>This page is hosted on GitHub Pages. GitHub logs the IP addresses of people who visit the page, for security purposes. The extension itself never opens or contacts this page.</p>
+<h2>Changes and contact</h2>
+<p>If the extension ever starts to handle data differently, this page will be updated, with a new date, before that version is published.</p>
+<p>Questions about this policy: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="uk" lang="uk">
+<h1>Політика приватності</h1>
+<p class="date">Чинна від 9 грудня 2026 року</p>
+<p class="sum">Start Board — розширення браузера, яке замінює сторінку нової вкладки сіткою ваших ярликів. У нього немає сервера, облікового запису, аналітики й реклами. Нічого з того, що ви в ньому робите, не надсилається ні розробникові, ні комусь іншому.</p>
+<h2>Що зберігається на вашому пристрої</h2>
+<ul>
+<li>Ваші ярлики: адреси сайтів, назви й категорії.</li>
+<li>Ваші налаштування: стиль, тема, сітка й кольори.</li>
+<li>Зображення тла, якщо ви його вибрали.</li>
+<li>Знімки сторінок, якщо ви їх дозволили.</li>
+</ul>
+<p>Усе це лишається у профілі браузера на цьому комп’ютері. Окремо від решти даних браузера воно не шифрується.</p>
+<h2>Знімки сторінок</h2>
+<p>Знімки вимкнені, доки ви не дозволите розширенню доступ до сайтів. Можна відмовитися й користуватися кольоровими плитками.</p>
+<p>Знімок показує верх сторінки так, як її бачите ви, зокрема після входу, тож на ньому може бути ваша пошта, сторінка облікового запису чи інше особисте.</p>
+<p>Доки доступ дозволено, розширення дивиться на адресу кожної сторінки, яку ви відкриваєте, — лише щоб зрозуміти, чи це один із сайтів на ваших плитках. Адреси інших сторінок не зберігаються.</p>
+<ul>
+<li>Знімаються лише сайти, які стоять на ваших плитках.</li>
+<li>У приватних вікнах (інкогніто) знімки не робляться ніколи.</li>
+<li>Знімки зберігаються лише на цьому комп’ютері й у файлі копії, який ви зберігаєте самі.</li>
+</ul>
+<h2>Найвідвідуваніші сайти</h2>
+<p>Якщо на першому запуску ви вибираєте «Додати найвідвідуваніші сайти», розширення просить у браузера список найвідвідуваніших сайтів, читає його один раз, робить із перших сайтів ярлики й одразу повертає дозвіл. Решта списку ніде не зберігається.</p>
+<h2>Пункт меню «Додати на стартову сторінку»</h2>
+<p>Коли ви вибираєте «Додати на стартову сторінку» в меню вкладки, розширення читає адресу й назву лише цієї вкладки.</p>
+<h2>Файл копії</h2>
+<p>Файл копії створюється лише тоді, коли ви самі його зберігаєте. У ньому ярлики, налаштування й знімки сторінок, але немає зображення тла. Файл не зашифрований. Де його тримати й кому дати — вирішуєте ви.</p>
+<h2>Чого розширення не робить</h2>
+<ul>
+<li>Не надсилає жодних даних ні розробникові, ні третім сторонам.</li>
+<li>Не має аналітики, реклами, звітів про помилки чи коду, що завантажується ззовні.</li>
+<li>Не продає й не передає даних, бо їх не має.</li>
+</ul>
+<h2>Вилучення даних</h2>
+<p>Доступ до сайтів можна будь-коли забрати в налаштуваннях розширень браузера; після цього нові знімки не робляться. Вилучення розширення видаляє все, що воно зберегло в браузері. Збережені вами файли копії лишаються там, де ви їх поклали.</p>
+<h2>Про цю сторінку</h2>
+<p>Цю сторінку розміщено на GitHub Pages. GitHub задля безпеки записує IP-адреси тих, хто її відвідує. Саме розширення цю сторінку ніколи не відкриває й до неї не звертається.</p>
+<h2>Зміни й звернення</h2>
+<p>Якщо розширення колись почне поводитися з даними інакше, цю сторінку буде оновлено, з новою датою, ще до публікації такої версії.</p>
+<p>Запитання про цю політику: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="de" lang="de">
+<h1>Datenschutzerklärung</h1>
+<p class="date">Gültig ab 9. Dezember 2026</p>
+<p class="sum">Start Board ist eine Browser-Erweiterung, die die Seite für neue Tabs durch ein Raster Ihrer Verknüpfungen ersetzt. Sie hat keinen Server, kein Konto, keine Analyse und keine Werbung. Nichts, was Sie darin tun, wird an den Entwickler oder an andere gesendet.</p>
+<h2>Was auf Ihrem Gerät gespeichert wird</h2>
+<ul>
+<li>Ihre Verknüpfungen: Adressen, Titel und Kategorien der Websites.</li>
+<li>Ihre Einstellungen: Stil, Design, Raster und Farben.</li>
+<li>Das Hintergrundbild, wenn Sie eines wählen.</li>
+<li>Bildschirmfotos der Seiten, wenn Sie sie erlauben.</li>
+</ul>
+<p>All das bleibt in Ihrem Browserprofil auf diesem Computer. Es wird nicht getrennt von den übrigen Browserdaten verschlüsselt.</p>
+<h2>Bildschirmfotos der Seiten</h2>
+<p>Bildschirmfotos sind aus, bis Sie der Erweiterung den Zugriff auf Websites erlauben. Sie können ablehnen und stattdessen Farbkacheln verwenden.</p>
+<p>Ein Bildschirmfoto zeigt den oberen Teil einer Seite so, wie Sie ihn sehen, auch nach der Anmeldung. Es kann daher Ihre E-Mails, eine Kontoseite oder andere persönliche Inhalte zeigen.</p>
+<p>Solange der Zugriff erlaubt ist, prüft die Erweiterung die Adresse jeder Seite, die Sie öffnen, nur um festzustellen, ob sie zu einer Ihrer Kacheln gehört. Adressen anderer Seiten werden nicht gespeichert.</p>
+<ul>
+<li>Bildschirmfotos werden nur von Websites gemacht, die auf Ihren Kacheln liegen.</li>
+<li>In privaten Fenstern (Inkognito) werden nie Bildschirmfotos gemacht.</li>
+<li>Sie werden nur auf diesem Computer und in einer Sicherungsdatei gespeichert, die Sie selbst speichern.</li>
+</ul>
+<h2>Meistbesuchte Websites</h2>
+<p>Wenn Sie beim ersten Start „Meistbesuchte Websites hinzufügen“ wählen, fragt die Erweiterung den Browser nach seiner Liste der meistbesuchten Websites, liest sie einmal, macht aus den obersten Websites Verknüpfungen und gibt die Berechtigung sofort zurück. Der Rest der Liste wird nicht aufbewahrt.</p>
+<h2>Der Menüeintrag „Zur Startseite hinzufügen“</h2>
+<p>Wenn Sie im Menü eines Tabs „Zur Startseite hinzufügen“ wählen, liest die Erweiterung Adresse und Titel genau dieses einen Tabs.</p>
+<h2>Sicherungsdatei</h2>
+<p>Eine Sicherungsdatei wird nur erstellt, wenn Sie sie selbst speichern. Sie enthält Ihre Verknüpfungen, Einstellungen und Bildschirmfotos der Seiten, aber nicht das Hintergrundbild. Die Datei ist nicht verschlüsselt. Wo Sie sie aufbewahren und an wen Sie sie weitergeben, entscheiden Sie.</p>
+<h2>Was die Erweiterung nicht tut</h2>
+<ul>
+<li>Sie sendet keine Daten an den Entwickler oder an Dritte.</li>
+<li>Sie hat keine Analyse, keine Werbung, keine Fehlerberichte und keinen aus der Ferne geladenen Code.</li>
+<li>Sie verkauft oder teilt keine Daten, weil sie keine hat.</li>
+</ul>
+<h2>Ihre Daten löschen</h2>
+<p>Den Zugriff auf Websites können Sie jederzeit in den Erweiterungseinstellungen des Browsers wieder entziehen; danach werden keine neuen Bildschirmfotos mehr gemacht. Wenn Sie die Erweiterung entfernen, wird alles gelöscht, was sie im Browser gespeichert hat. Sicherungsdateien, die Sie gespeichert haben, bleiben dort, wo Sie sie abgelegt haben.</p>
+<h2>Über diese Seite</h2>
+<p>Diese Seite wird auf GitHub Pages gehostet. GitHub protokolliert aus Sicherheitsgründen die IP-Adressen der Besucher der Seite. Die Erweiterung selbst öffnet diese Seite nie und nimmt keinen Kontakt zu ihr auf.</p>
+<h2>Änderungen und Kontakt</h2>
+<p>Sollte die Erweiterung künftig anders mit Daten umgehen, wird diese Seite mit einem neuen Datum aktualisiert, bevor diese Version veröffentlicht wird.</p>
+<p>Fragen zu dieser Erklärung: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="es" lang="es">
+<h1>Política de privacidad</h1>
+<p class="date">En vigor desde el 9 de diciembre de 2026</p>
+<p class="sum">Start Board es una extensión del navegador que sustituye la página de nueva pestaña por una cuadrícula de tus accesos directos. No tiene servidor, cuenta, analíticas ni anuncios. Nada de lo que haces en ella se envía al desarrollador ni a nadie más.</p>
+<h2>Qué se guarda en tu dispositivo</h2>
+<ul>
+<li>Tus accesos directos: direcciones de sitios, títulos y categorías.</li>
+<li>Tus ajustes: estilo, tema, cuadrícula y colores.</li>
+<li>La imagen de fondo, si eliges una.</li>
+<li>Capturas de página, si las permites.</li>
+</ul>
+<p>Todo esto permanece en el perfil de tu navegador en este equipo. No se cifra por separado del resto de los datos del navegador.</p>
+<h2>Capturas de página</h2>
+<p>Las capturas están desactivadas hasta que permitas a la extensión acceder a los sitios web. Puedes rechazarlo y usar mosaicos de color.</p>
+<p>Una captura muestra la parte superior de una página tal como la ves, también con la sesión iniciada, así que puede mostrar tu correo, la página de una cuenta u otro contenido personal.</p>
+<p>Mientras el acceso esté permitido, la extensión mira la dirección de cada página que abres, solo para saber si es uno de tus mosaicos. Las direcciones de otras páginas no se guardan.</p>
+<ul>
+<li>Solo se hacen capturas de los sitios que están en tus mosaicos.</li>
+<li>Nunca se hacen en ventanas privadas (incógnito).</li>
+<li>Se guardan solo en este equipo y en un archivo de copia que guardas tú mismo.</li>
+</ul>
+<h2>Sitios más visitados</h2>
+<p>Si en el primer inicio eliges «Añadir tus sitios más visitados», la extensión pide al navegador su lista de sitios más visitados, la lee una sola vez, convierte los primeros sitios en accesos directos y devuelve el permiso de inmediato. El resto de la lista no se conserva.</p>
+<h2>La opción de menú «Agregar a la página de inicio»</h2>
+<p>Cuando eliges «Agregar a la página de inicio» en el menú de una pestaña, la extensión lee la dirección y el título de esa única pestaña.</p>
+<h2>Archivo de copia</h2>
+<p>Un archivo de copia se crea solo cuando tú lo guardas. Contiene tus accesos directos, ajustes y capturas de página, pero no la imagen de fondo. El archivo no está cifrado. Dónde lo guardas y a quién se lo das depende de ti.</p>
+<h2>Lo que la extensión no hace</h2>
+<ul>
+<li>No envía ningún dato al desarrollador ni a terceros.</li>
+<li>No tiene analíticas, anuncios, informes de errores ni código cargado de forma remota.</li>
+<li>No vende ni comparte datos, porque no tiene ninguno.</li>
+</ul>
+<h2>Eliminar tus datos</h2>
+<p>Puedes retirar el acceso a los sitios web en cualquier momento en los ajustes de extensiones del navegador; después ya no se hacen capturas nuevas. Al quitar la extensión se elimina todo lo que guardó en el navegador. Los archivos de copia que hayas guardado permanecen donde los pusiste.</p>
+<h2>Acerca de esta página</h2>
+<p>Esta página está alojada en GitHub Pages. GitHub registra, por motivos de seguridad, las direcciones IP de quienes la visitan. La extensión nunca abre esta página ni se conecta con ella.</p>
+<h2>Cambios y contacto</h2>
+<p>Si la extensión llegara a tratar los datos de otra forma, esta página se actualizará, con una fecha nueva, antes de publicar esa versión.</p>
+<p>Preguntas sobre esta política: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="fr" lang="fr">
+<h1>Politique de confidentialité</h1>
+<p class="date">En vigueur à partir du 9 décembre 2026</p>
+<p class="sum">Start Board est une extension de navigateur qui remplace la page du nouvel onglet par une grille de vos raccourcis. Elle n’a ni serveur, ni compte, ni outil d’analyse, ni publicité. Rien de ce que vous y faites n’est envoyé au développeur ni à personne d’autre.</p>
+<h2>Ce qui est enregistré sur votre appareil</h2>
+<ul>
+<li>Vos raccourcis : adresses des sites, titres et catégories.</li>
+<li>Vos paramètres : style, thème, grille et couleurs.</li>
+<li>L’image d’arrière-plan, si vous en choisissez une.</li>
+<li>Les captures des pages, si vous les autorisez.</li>
+</ul>
+<p>Tout cela reste dans votre profil de navigateur sur cet ordinateur. Ces données ne sont pas chiffrées séparément du reste des données du navigateur.</p>
+<h2>Captures des pages</h2>
+<p>Les captures sont désactivées tant que vous n’autorisez pas l’extension à accéder aux sites web. Vous pouvez refuser et utiliser des tuiles de couleur.</p>
+<p>Une capture montre le haut d’une page telle que vous la voyez, y compris une fois connecté ; elle peut donc montrer votre messagerie, la page d’un compte ou d’autres contenus personnels.</p>
+<p>Tant que l’accès est autorisé, l’extension regarde l’adresse de chaque page que vous ouvrez, uniquement pour savoir si elle correspond à l’une de vos tuiles. Les adresses des autres pages ne sont pas enregistrées.</p>
+<ul>
+<li>Des captures ne sont faites que pour les sites présents sur vos tuiles.</li>
+<li>Elles ne sont jamais faites dans les fenêtres de navigation privée.</li>
+<li>Elles sont conservées uniquement sur cet ordinateur et dans un fichier de sauvegarde que vous enregistrez vous-même.</li>
+</ul>
+<h2>Sites les plus visités</h2>
+<p>Si, au premier lancement, vous choisissez « Ajouter vos sites les plus visités », l’extension demande au navigateur sa liste des sites les plus visités, la lit une seule fois, transforme les premiers sites en raccourcis et rend aussitôt l’autorisation. Le reste de la liste n’est pas conservé.</p>
+<h2>L’élément de menu « Ajouter à la page de démarrage »</h2>
+<p>Lorsque vous choisissez « Ajouter à la page de démarrage » dans le menu d’un onglet, l’extension lit l’adresse et le titre de cet onglet uniquement.</p>
+<h2>Fichier de sauvegarde</h2>
+<p>Un fichier de sauvegarde n’est créé que lorsque vous l’enregistrez vous-même. Il contient vos raccourcis, vos paramètres et les captures des pages, mais pas l’image d’arrière-plan. Le fichier n’est pas chiffré. Où vous le gardez et à qui vous le donnez, c’est à vous d’en décider.</p>
+<h2>Ce que l’extension ne fait pas</h2>
+<ul>
+<li>Elle n’envoie aucune donnée au développeur ni à des tiers.</li>
+<li>Elle n’a ni analyse, ni publicité, ni rapports d’erreurs, ni code chargé à distance.</li>
+<li>Elle ne vend ni ne partage de données, car elle n’en détient aucune.</li>
+</ul>
+<h2>Supprimer vos données</h2>
+<p>Vous pouvez retirer à tout moment l’accès aux sites web dans les paramètres des extensions du navigateur ; plus aucune nouvelle capture n’est alors faite. Supprimer l’extension efface tout ce qu’elle a enregistré dans le navigateur. Les fichiers de sauvegarde que vous avez enregistrés restent là où vous les avez placés.</p>
+<h2>À propos de cette page</h2>
+<p>Cette page est hébergée sur GitHub Pages. GitHub enregistre, pour des raisons de sécurité, les adresses IP des personnes qui la consultent. L’extension elle-même n’ouvre jamais cette page et ne la contacte pas.</p>
+<h2>Modifications et contact</h2>
+<p>Si l’extension venait à traiter les données autrement, cette page serait mise à jour, avec une nouvelle date, avant la publication de cette version.</p>
+<p>Questions sur cette politique : <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="it" lang="it">
+<h1>Informativa sulla privacy</h1>
+<p class="date">In vigore dal 9 dicembre 2026</p>
+<p class="sum">Start Board è un’estensione del browser che sostituisce la pagina della nuova scheda con una griglia delle tue scorciatoie. Non ha server, account, analisi né pubblicità. Nulla di ciò che fai al suo interno viene inviato allo sviluppatore o a qualcun altro.</p>
+<h2>Cosa viene salvato sul tuo dispositivo</h2>
+<ul>
+<li>Le tue scorciatoie: indirizzi dei siti, titoli e categorie.</li>
+<li>Le tue impostazioni: stile, tema, griglia e colori.</li>
+<li>L’immagine di sfondo, se ne scegli una.</li>
+<li>Le schermate delle pagine, se le consenti.</li>
+</ul>
+<p>Tutto questo resta nel profilo del browser su questo computer. Non è cifrato separatamente dal resto dei dati del browser.</p>
+<h2>Schermate delle pagine</h2>
+<p>Le schermate sono disattivate finché non consenti all’estensione di accedere ai siti web. Puoi rifiutare e usare i riquadri colorati.</p>
+<p>Una schermata mostra la parte alta di una pagina come la vedi tu, anche dopo l’accesso, quindi può mostrare la tua posta, la pagina di un account o altri contenuti personali.</p>
+<p>Finché l’accesso è consentito, l’estensione guarda l’indirizzo di ogni pagina che apri, solo per capire se è uno dei tuoi riquadri. Gli indirizzi delle altre pagine non vengono salvati.</p>
+<ul>
+<li>Si fanno schermate solo dei siti che si trovano sui tuoi riquadri.</li>
+<li>Non vengono mai fatte nelle finestre private (in incognito).</li>
+<li>Vengono conservate solo su questo computer e in un file di backup che salvi tu stesso.</li>
+</ul>
+<h2>Siti più visitati</h2>
+<p>Se al primo avvio scegli «Aggiungi i siti più visitati», l’estensione chiede al browser l’elenco dei siti più visitati, lo legge una sola volta, trasforma i primi siti in scorciatoie e restituisce subito l’autorizzazione. Il resto dell’elenco non viene conservato.</p>
+<h2>La voce di menu «Aggiungi alla pagina iniziale»</h2>
+<p>Quando scegli «Aggiungi alla pagina iniziale» nel menu di una scheda, l’estensione legge l’indirizzo e il titolo di quella sola scheda.</p>
+<h2>File di backup</h2>
+<p>Un file di backup viene creato solo quando lo salvi tu. Contiene le tue scorciatoie, le impostazioni e le schermate delle pagine, ma non l’immagine di sfondo. Il file non è cifrato. Dove lo conservi e a chi lo dai lo decidi tu.</p>
+<h2>Cosa non fa l’estensione</h2>
+<ul>
+<li>Non invia alcun dato allo sviluppatore né a terzi.</li>
+<li>Non ha analisi, pubblicità, segnalazioni di errori né codice caricato da remoto.</li>
+<li>Non vende né condivide dati, perché non ne ha.</li>
+</ul>
+<h2>Eliminare i tuoi dati</h2>
+<p>Puoi revocare in qualsiasi momento l’accesso ai siti web nelle impostazioni delle estensioni del browser; dopo non vengono più fatte nuove schermate. Rimuovere l’estensione elimina tutto ciò che ha salvato nel browser. I file di backup che hai salvato restano dove li hai messi.</p>
+<h2>Informazioni su questa pagina</h2>
+<p>Questa pagina è ospitata su GitHub Pages. GitHub registra, per motivi di sicurezza, gli indirizzi IP di chi la visita. L’estensione stessa non apre mai questa pagina e non la contatta.</p>
+<h2>Modifiche e contatti</h2>
+<p>Se l’estensione dovesse mai trattare i dati in modo diverso, questa pagina verrà aggiornata, con una nuova data, prima della pubblicazione di quella versione.</p>
+<p>Domande su questa informativa: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="pl" lang="pl">
+<h1>Polityka prywatności</h1>
+<p class="date">Obowiązuje od 9 grudnia 2026 r.</p>
+<p class="sum">Start Board to rozszerzenie przeglądarki, które zastępuje stronę nowej karty siatką Twoich skrótów. Nie ma serwera, konta, analityki ani reklam. Nic z tego, co w nim robisz, nie jest wysyłane do twórcy ani do nikogo innego.</p>
+<h2>Co jest przechowywane na Twoim urządzeniu</h2>
+<ul>
+<li>Twoje skróty: adresy witryn, tytuły i kategorie.</li>
+<li>Twoje ustawienia: styl, motyw, siatka i kolory.</li>
+<li>Obraz tła, jeśli go wybierzesz.</li>
+<li>Zrzuty stron, jeśli je włączysz.</li>
+</ul>
+<p>Wszystko to pozostaje w profilu przeglądarki na tym komputerze. Dane te nie są szyfrowane osobno, poza resztą danych przeglądarki.</p>
+<h2>Zrzuty stron</h2>
+<p>Zrzuty są wyłączone, dopóki nie pozwolisz rozszerzeniu na dostęp do witryn. Możesz odmówić i używać kolorowych kafelków.</p>
+<p>Zrzut pokazuje górną część strony tak, jak ją widzisz, także po zalogowaniu, więc może przedstawiać Twoją pocztę, stronę konta lub inne treści osobiste.</p>
+<p>Dopóki dostęp jest dozwolony, rozszerzenie sprawdza adres każdej otwieranej przez Ciebie strony, tylko po to, by ustalić, czy jest to jeden z Twoich kafelków. Adresy innych stron nie są zapisywane.</p>
+<ul>
+<li>Zrzuty są robione tylko dla witryn, które znajdują się na Twoich kafelkach.</li>
+<li>Nigdy nie są robione w oknach prywatnych (incognito).</li>
+<li>Są przechowywane tylko na tym komputerze i w pliku kopii zapasowej, który zapisujesz samodzielnie.</li>
+</ul>
+<h2>Najczęściej odwiedzane witryny</h2>
+<p>Jeśli przy pierwszym uruchomieniu wybierzesz „Dodaj najczęściej odwiedzane witryny”, rozszerzenie prosi przeglądarkę o listę najczęściej odwiedzanych witryn, odczytuje ją jednorazowo, zamienia pierwsze witryny z listy w skróty i od razu zwraca uprawnienie. Reszta listy nie jest zachowywana.</p>
+<h2>Pozycja menu „Dodaj do strony startowej”</h2>
+<p>Gdy wybierzesz „Dodaj do strony startowej” w menu karty, rozszerzenie odczytuje adres i tytuł tylko tej jednej karty.</p>
+<h2>Plik kopii zapasowej</h2>
+<p>Plik kopii zapasowej powstaje tylko wtedy, gdy sam go zapiszesz. Zawiera Twoje skróty, ustawienia i zrzuty stron, ale nie obraz tła. Plik nie jest szyfrowany. To Ty decydujesz, gdzie go przechowujesz i komu go dajesz.</p>
+<h2>Czego rozszerzenie nie robi</h2>
+<ul>
+<li>Nie wysyła żadnych danych do twórcy ani do osób trzecich.</li>
+<li>Nie ma analityki, reklam, raportów o błędach ani kodu ładowanego zdalnie.</li>
+<li>Nie sprzedaje ani nie udostępnia danych, bo ich nie ma.</li>
+</ul>
+<h2>Usuwanie Twoich danych</h2>
+<p>Dostęp do witryn możesz w każdej chwili cofnąć w ustawieniach rozszerzeń przeglądarki; potem nowe zrzuty nie są już robione. Usunięcie rozszerzenia kasuje wszystko, co zapisało w przeglądarce. Zapisane przez Ciebie pliki kopii zapasowej pozostają tam, gdzie zostały zapisane.</p>
+<h2>O tej stronie</h2>
+<p>Ta strona jest hostowana w GitHub Pages. GitHub ze względów bezpieczeństwa zapisuje adresy IP osób, które ją odwiedzają. Samo rozszerzenie nigdy nie otwiera tej strony ani się z nią nie łączy.</p>
+<h2>Zmiany i kontakt</h2>
+<p>Jeśli rozszerzenie kiedykolwiek zacznie przetwarzać dane inaczej, ta strona zostanie zaktualizowana, z nową datą, przed opublikowaniem takiej wersji.</p>
+<p>Pytania dotyczące tej polityki: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+<article id="pt" lang="pt">
+<h1>Política de privacidade</h1>
+<p class="date">Em vigor desde 9 de dezembro de 2026</p>
+<p class="sum">O Start Board é uma extensão de navegador que substitui a página de nova aba por uma grade dos seus atalhos. Ele não tem servidor, conta, análises nem anúncios. Nada do que você faz nele é enviado ao desenvolvedor ou a qualquer outra pessoa.</p>
+<h2>O que fica armazenado no seu dispositivo</h2>
+<ul>
+<li>Seus atalhos: endereços de sites, títulos e categorias.</li>
+<li>Suas configurações: estilo, tema, grade e cores.</li>
+<li>A imagem de fundo, se você escolher uma.</li>
+<li>Capturas das páginas, se você as permitir.</li>
+</ul>
+<p>Tudo isso permanece no perfil do seu navegador neste computador. Não é criptografado separadamente do restante dos dados do navegador.</p>
+<h2>Capturas das páginas</h2>
+<p>As capturas ficam desativadas até você permitir que a extensão acesse os sites. Você pode recusar e usar blocos coloridos.</p>
+<p>Uma captura mostra a parte de cima de uma página como você a vê, inclusive depois de entrar na conta, por isso pode mostrar seu e-mail, a página de uma conta ou outro conteúdo pessoal.</p>
+<p>Enquanto o acesso estiver permitido, a extensão olha o endereço de cada página que você abre, apenas para saber se é um dos seus blocos. Os endereços das outras páginas não são armazenados.</p>
+<ul>
+<li>Só são feitas capturas dos sites que estão nos seus blocos.</li>
+<li>Elas nunca são feitas em janelas privadas (anônimas).</li>
+<li>São salvas apenas neste computador e em um arquivo de backup que você mesmo salva.</li>
+</ul>
+<h2>Sites mais visitados</h2>
+<p>Se, na primeira inicialização, você escolher “Adicionar os sites mais visitados”, a extensão pede ao navegador a lista de sites mais visitados, lê essa lista uma única vez, transforma os primeiros sites em atalhos e devolve a permissão logo em seguida. O restante da lista não é guardado.</p>
+<h2>O item de menu “Adicionar à página inicial”</h2>
+<p>Quando você escolhe “Adicionar à página inicial” no menu de uma aba, a extensão lê o endereço e o título somente dessa aba.</p>
+<h2>Arquivo de backup</h2>
+<p>Um arquivo de backup só é criado quando você mesmo o salva. Ele contém seus atalhos, configurações e capturas das páginas, mas não a imagem de fundo. O arquivo não é criptografado. Onde guardá-lo e a quem entregá-lo é decisão sua.</p>
+<h2>O que a extensão não faz</h2>
+<ul>
+<li>Não envia nenhum dado ao desenvolvedor nem a terceiros.</li>
+<li>Não tem análises, anúncios, relatórios de erros nem código carregado remotamente.</li>
+<li>Não vende nem compartilha dados, porque não tem nenhum.</li>
+</ul>
+<h2>Excluir seus dados</h2>
+<p>Você pode retirar o acesso aos sites a qualquer momento nas configurações de extensões do navegador; depois disso, nenhuma nova captura é feita. Remover a extensão apaga tudo o que ela armazenou no navegador. Os arquivos de backup que você salvou permanecem onde você os colocou.</p>
+<h2>Sobre esta página</h2>
+<p>Esta página está hospedada no GitHub Pages. O GitHub registra, por motivos de segurança, os endereços IP de quem a visita. A própria extensão nunca abre esta página nem entra em contato com ela.</p>
+<h2>Alterações e contato</h2>
+<p>Se a extensão algum dia passar a tratar os dados de outra forma, esta página será atualizada, com uma nova data, antes de essa versão ser publicada.</p>
+<p>Dúvidas sobre esta política: <a href="mailto:startboard@proton.me">startboard@proton.me</a>.</p>
+</article>
+</main>
+</div>
+</body>
+</html>
